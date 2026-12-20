@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Minimal Obsidian Header -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0B0F19,50:111827,100:0B0F19&height=175&section=header&text=CHRIS%20MON%20SAJI&fontSize=42&fontColor=F8FAFC&fontAlignY=44&desc=Cyber%20Forensics%20%20%C2%B7%20%20Systems%20%20%C2%B7%20%20Open%20Source&descSize=16&descColor=94A3B8&descAlignY=66&animation=fadeIn" alt="Chris Mon Saji Header" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0B0F19,50:111827,100:0B0F19&height=175&section=header&text=CHRIZ%203656&fontSize=42&fontColor=F8FAFC&fontAlignY=44&desc=Cyber%20Forensics%20%20%C2%B7%20%20Systems%20%20%C2%B7%20%20Open%20Source&descSize=16&descColor=94A3B8&descAlignY=66&animation=fadeIn" alt="Chris Mon Saji Header" />
 
 <br />
 
